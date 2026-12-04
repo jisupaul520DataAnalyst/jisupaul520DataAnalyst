@@ -31,7 +31,7 @@ I work with Excel and Power BI to clean, analyze, and visualize data, creating i
 
 ### Connect with Me
 
-- **LinkedIn:** [Jisu Paul](https://www.linkedin.com/in/jisu-paul-6026792b/)
+- **LinkedIn:** https://www.linkedin.com/in/jisu-paul-6026792b5/
 - **GitHub:** [jisupaul520DataAnalyst](https://github.com/jisupaul520DataAnalyst)
 
 ---
